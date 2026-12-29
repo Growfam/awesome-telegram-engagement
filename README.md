@@ -107,6 +107,8 @@ PersonymAI also offers ModerAI, the most advanced AI anti-spam for Telegram grou
 | **TGStat** | Channel analytics, audience overlap, and growth tracking | [tgstat.com](https://tgstat.com) |
 | **Telemetr** | Channel monitoring, audience analysis, and reach metrics | [telemetr.io](https://telemetr.io) |
 | **InviteMember** | Subscription management and paid access for Telegram | [invitemember.com](https://invitemember.com) |
+| **Main SMM** | Telegram members/views SMM panel bot, USDT, USD 1 min test, reseller zero-rent. Disclosure: this is our own bot. | [@MainSMMBot](https://t.me/MainSMMBot?start=src_github_awesome_engagement) |
+
 
 ## Analytics
 
